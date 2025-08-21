@@ -1,0 +1,14 @@
+# Noyau deep learning (inclut Keras)
+tensorflow>=2.12.0
+
+# NumPy / plotting / notebook
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+
+# Évaluation / métriques
+scikit-learn>=1.3.0
+
+# (Optionnel) Suivi d'entraînement
+tensorboard>=2.12.0
